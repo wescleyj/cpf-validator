@@ -36,3 +36,6 @@ This repository contains a C implementation for validating Brazilian CPF (Cadast
 - **Output**: The program displays whether the CPF is valid or invalid.
 - The program continues running until EOF is encountered.
 
+## Author
+
+Wescley Júnior — [wescley.dev](https://wescley.dev)
